@@ -1,0 +1,1 @@
+# virustotal-submitter-bin
